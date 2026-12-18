@@ -1,0 +1,342 @@
+<mxfile host="app.diagrams.net" agent="OpenAI" pages="2">
+  <diagram id="overview" name="01 CJM — обзор">
+    <mxGraphModel dx="2121" dy="1479" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="880" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=27;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="CJM | МТС Live × Ticketland · «Три концерта за 30 дней»" vertex="1">
+          <mxGeometry height="72" width="2080" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="PRE-SHOPPING" vertex="1">
+          <mxGeometry height="46" width="581" x="55" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="ONLINE EXPERIENCE" vertex="1">
+          <mxGeometry height="46" width="286" x="645" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="PAYMENT" vertex="1">
+          <mxGeometry height="46" width="286" x="940" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="POST-SHOPPING" vertex="1">
+          <mxGeometry height="46" width="876" x="1235" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="1. Возникла потребность" vertex="1">
+          <mxGeometry height="92" width="278" x="55" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Вспоминает про концерты; видит предложение" vertex="1">
+          <mxGeometry height="133" width="278" x="55" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Не знает, где искать новые группы" vertex="1">
+          <mxGeometry height="111" width="278" x="55" y="447" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Короткий оффер: «3 концерта за 30 дней»" vertex="1">
+          <mxGeometry height="125" width="278" x="55" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="2. Поиск альтернатив" vertex="1">
+          <mxGeometry height="92" width="278" x="350" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="c7" style="endArrow=block;html=1;strokeColor=#9A9A9A;strokeWidth=2;rounded=1;edgeStyle=orthogonalEdgeStyle;fontColor=#111111;" target="c11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Сравнивает разовые билеты и абонемент" vertex="1">
+          <mxGeometry height="133" width="278" x="350" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Непонятно, выгоднее ли разовых билетов" vertex="1">
+          <mxGeometry height="111" width="278" x="350" y="447" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Показать сравнение с тремя разовыми билетами" vertex="1">
+          <mxGeometry height="125" width="278" x="350" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="3. Выбор афиши" vertex="1">
+          <mxGeometry height="92" width="278" x="645" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="c11" style="endArrow=block;html=1;strokeColor=#9A9A9A;strokeWidth=2;rounded=1;edgeStyle=orthogonalEdgeStyle;fontColor=#111111;" target="c16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Фильтрует жанры, даты, площадки, квоты" vertex="1">
+          <mxGeometry height="133" width="278" x="645" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Недостаточно выбора; даты не подходят" vertex="1">
+          <mxGeometry height="111" width="278" x="645" y="447" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="До оплаты показать полную афишу и остатки" vertex="1">
+          <mxGeometry height="125" width="278" x="645" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="4. Оплата пакета" vertex="1">
+          <mxGeometry height="92" width="278" x="940" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="c16" style="endArrow=block;html=1;strokeColor=#9A9A9A;strokeWidth=2;rounded=1;edgeStyle=orthogonalEdgeStyle;fontColor=#111111;" target="c21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Проверяет условия и оплачивает 3 290 ₽" vertex="1">
+          <mxGeometry height="133" width="278" x="940" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Неясен возврат; опасение потерять деньги" vertex="1">
+          <mxGeometry height="111" width="278" x="940" y="447" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Понятные правила и итоговую цену" vertex="1">
+          <mxGeometry height="125" width="278" x="940" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="5. Бронирование" vertex="1">
+          <mxGeometry height="92" width="278" x="1235" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" edge="1" parent="1" source="c21" style="endArrow=block;html=1;strokeColor=#9A9A9A;strokeWidth=2;rounded=1;edgeStyle=orthogonalEdgeStyle;fontColor=#111111;" target="c26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Выбирает 3 события; подтверждает бронь" vertex="1">
+          <mxGeometry height="133" width="278" x="1235" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Места закончились; бронь не прошла" vertex="1">
+          <mxGeometry height="111" width="278" x="1235" y="447" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Личный кабинет 0/3; контроль квот и уведомления" vertex="1">
+          <mxGeometry height="125" width="278" x="1235" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="6. Посещение" vertex="1">
+          <mxGeometry height="92" width="278" x="1530" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" edge="1" parent="1" source="c26" style="endArrow=block;html=1;strokeColor=#9A9A9A;strokeWidth=2;rounded=1;edgeStyle=orthogonalEdgeStyle;fontColor=#111111;" target="c31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Получает билеты; приходит на площадки" vertex="1">
+          <mxGeometry height="133" width="278" x="1530" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Отмена события; проблемы на входе" vertex="1">
+          <mxGeometry height="111" width="278" x="1530" y="447" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Электронные билеты; алгоритм отмены" vertex="1">
+          <mxGeometry height="125" width="278" x="1530" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="7. Оценка и повтор" vertex="1">
+          <mxGeometry height="92" width="278" x="1825" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="e37" edge="1" parent="1" source="c31" style="endArrow=block;html=1;strokeColor=#9A9A9A;strokeWidth=2;rounded=1;edgeStyle=orthogonalEdgeStyle;fontColor=#111111;" target="c36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Сравнивает опыт с ожиданиями; даёт отзыв" vertex="1">
+          <mxGeometry height="133" width="278" x="1825" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Осталось неиспользованное посещение" vertex="1">
+          <mxGeometry height="111" width="278" x="1825" y="447" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Напоминания; отзыв; повтор при спросе" vertex="1">
+          <mxGeometry height="125" width="278" x="1825" y="571" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="detailed" name="02 CJM — полная карта">
+    <mxGraphModel dx="1703" dy="1187" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2440" pageHeight="1370" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=25;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="КАРТА КЛИЕНТСКОГО ПУТИ / МТС «Три концерта за 30 дней»" vertex="1">
+          <mxGeometry height="70" width="2350" x="25" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Pre-Shopping" vertex="1">
+          <mxGeometry height="65" width="582" x="302" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Online Experience" vertex="1">
+          <mxGeometry height="65" width="287" x="892" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="c47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Payment" vertex="1">
+          <mxGeometry height="65" width="287" x="1187" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="c48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=13;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Post-Shopping" vertex="1">
+          <mxGeometry height="65" width="878" x="1482" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="c51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=15;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="ЭТАП / СТАДИЯ" vertex="1">
+          <mxGeometry height="70" width="265" x="25" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="c52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="1. Возникла потребность" vertex="1">
+          <mxGeometry height="70" width="287" x="302" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="c53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="2. Поиск альтернатив" vertex="1">
+          <mxGeometry height="70" width="287" x="597" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="c54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="3. Выбор афиши" vertex="1">
+          <mxGeometry height="70" width="287" x="892" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="c55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="4. Оплата пакета" vertex="1">
+          <mxGeometry height="70" width="287" x="1187" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="c56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="5. Бронирование" vertex="1">
+          <mxGeometry height="70" width="287" x="1482" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="c57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="6. Посещение" vertex="1">
+          <mxGeometry height="70" width="287" x="1777" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="c58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="7. Оценка и повтор" vertex="1">
+          <mxGeometry height="70" width="287" x="2072" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="c59" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Цель" vertex="1">
+          <mxGeometry height="131" width="265" x="25" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="c60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Найти 2–3 вечера живой музыки" vertex="1">
+          <mxGeometry height="131" width="287" x="302" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="c61" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Сравнить варианты и расходы" vertex="1">
+          <mxGeometry height="131" width="287" x="597" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="c62" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Убедиться, что найдутся 3 концерта" vertex="1">
+          <mxGeometry height="131" width="287" x="892" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="c63" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Купить пакет за понятную сумму" vertex="1">
+          <mxGeometry height="131" width="287" x="1187" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="c64" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Забронировать разные концерты" vertex="1">
+          <mxGeometry height="131" width="287" x="1482" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="c65" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Попасть на все 3 события" vertex="1">
+          <mxGeometry height="131" width="287" x="1777" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="c66" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Оценить пользу и решить о повторе" vertex="1">
+          <mxGeometry height="131" width="287" x="2072" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="c67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Действия" vertex="1">
+          <mxGeometry height="131" width="265" x="25" y="396" as="geometry" />
+        </mxCell>
+        <mxCell id="c68" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Вспоминает про концерты; видит предложение" vertex="1">
+          <mxGeometry height="131" width="287" x="302" y="396" as="geometry" />
+        </mxCell>
+        <mxCell id="c69" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Сравнивает разовые билеты и абонемент" vertex="1">
+          <mxGeometry height="131" width="287" x="597" y="396" as="geometry" />
+        </mxCell>
+        <mxCell id="c70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Фильтрует жанры, даты, площадки, квоты" vertex="1">
+          <mxGeometry height="131" width="287" x="892" y="396" as="geometry" />
+        </mxCell>
+        <mxCell id="c71" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Проверяет условия и оплачивает 3 290 ₽" vertex="1">
+          <mxGeometry height="131" width="287" x="1187" y="396" as="geometry" />
+        </mxCell>
+        <mxCell id="c72" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Выбирает 3 события; подтверждает бронь" vertex="1">
+          <mxGeometry height="131" width="287" x="1482" y="396" as="geometry" />
+        </mxCell>
+        <mxCell id="c73" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Получает билеты; приходит на площадки" vertex="1">
+          <mxGeometry height="131" width="287" x="1777" y="396" as="geometry" />
+        </mxCell>
+        <mxCell id="c74" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Сравнивает опыт с ожиданиями; даёт отзыв" vertex="1">
+          <mxGeometry height="131" width="287" x="2072" y="396" as="geometry" />
+        </mxCell>
+        <mxCell id="c75" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Точки контакта" vertex="1">
+          <mxGeometry height="131" width="265" x="25" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="c76" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Афиша Ticketland, партнёрские посты" vertex="1">
+          <mxGeometry height="131" width="287" x="302" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="c77" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Ticketland, поисковая выдача, email" vertex="1">
+          <mxGeometry height="131" width="287" x="597" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="c78" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Лендинг пакета, интерактивный календарь" vertex="1">
+          <mxGeometry height="131" width="287" x="892" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="c79" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Страница оплаты Ticketland, чек" vertex="1">
+          <mxGeometry height="131" width="287" x="1187" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="c80" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Личный кабинет, email / уведомления" vertex="1">
+          <mxGeometry height="131" width="287" x="1482" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="c81" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Электронный билет, вход на площадку" vertex="1">
+          <mxGeometry height="131" width="287" x="1777" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="c82" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Опрос CSAT/NPS, повторное предложение" vertex="1">
+          <mxGeometry height="131" width="287" x="2072" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="c83" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Ожидания" vertex="1">
+          <mxGeometry height="131" width="265" x="25" y="674" as="geometry" />
+        </mxCell>
+        <mxCell id="c84" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Новые впечатления без лишних затрат" vertex="1">
+          <mxGeometry height="131" width="287" x="302" y="674" as="geometry" />
+        </mxCell>
+        <mxCell id="c85" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Реальная экономия и свобода выбора" vertex="1">
+          <mxGeometry height="131" width="287" x="597" y="674" as="geometry" />
+        </mxCell>
+        <mxCell id="c86" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Есть 3 интересных концерта на удобные даты" vertex="1">
+          <mxGeometry height="131" width="287" x="892" y="674" as="geometry" />
+        </mxCell>
+        <mxCell id="c87" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Цена окончательная; условия понятны" vertex="1">
+          <mxGeometry height="131" width="287" x="1187" y="674" as="geometry" />
+        </mxCell>
+        <mxCell id="c88" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Квоты актуальны, места подтверждены" vertex="1">
+          <mxGeometry height="131" width="287" x="1482" y="674" as="geometry" />
+        </mxCell>
+        <mxCell id="c89" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Без проблем попасть на мероприятия" vertex="1">
+          <mxGeometry height="131" width="287" x="1777" y="674" as="geometry" />
+        </mxCell>
+        <mxCell id="c90" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Стоило ли 3 290 ₽? Хочу ли ещё?" vertex="1">
+          <mxGeometry height="131" width="287" x="2072" y="674" as="geometry" />
+        </mxCell>
+        <mxCell id="c91" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Боли / риски" vertex="1">
+          <mxGeometry height="131" width="265" x="25" y="813" as="geometry" />
+        </mxCell>
+        <mxCell id="c92" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Не знает, где искать новые группы" vertex="1">
+          <mxGeometry height="131" width="287" x="302" y="813" as="geometry" />
+        </mxCell>
+        <mxCell id="c93" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Непонятно, выгоднее ли разовых билетов" vertex="1">
+          <mxGeometry height="131" width="287" x="597" y="813" as="geometry" />
+        </mxCell>
+        <mxCell id="c94" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Недостаточно выбора; даты не подходят" vertex="1">
+          <mxGeometry height="131" width="287" x="892" y="813" as="geometry" />
+        </mxCell>
+        <mxCell id="c95" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Неясен возврат; опасение потерять деньги" vertex="1">
+          <mxGeometry height="131" width="287" x="1187" y="813" as="geometry" />
+        </mxCell>
+        <mxCell id="c96" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Места закончились; бронь не прошла" vertex="1">
+          <mxGeometry height="131" width="287" x="1482" y="813" as="geometry" />
+        </mxCell>
+        <mxCell id="c97" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Отмена события; проблемы на входе" vertex="1">
+          <mxGeometry height="131" width="287" x="1777" y="813" as="geometry" />
+        </mxCell>
+        <mxCell id="c98" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Осталось неиспользованное посещение" vertex="1">
+          <mxGeometry height="131" width="287" x="2072" y="813" as="geometry" />
+        </mxCell>
+        <mxCell id="c99" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Решения" vertex="1">
+          <mxGeometry height="131" width="265" x="25" y="952" as="geometry" />
+        </mxCell>
+        <mxCell id="c100" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Короткий оффер: «3 концерта за 30 дней»" vertex="1">
+          <mxGeometry height="131" width="287" x="302" y="952" as="geometry" />
+        </mxCell>
+        <mxCell id="c101" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Показать сравнение с тремя разовыми билетами" vertex="1">
+          <mxGeometry height="131" width="287" x="597" y="952" as="geometry" />
+        </mxCell>
+        <mxCell id="c102" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="До оплаты показать полную афишу и остатки" vertex="1">
+          <mxGeometry height="131" width="287" x="892" y="952" as="geometry" />
+        </mxCell>
+        <mxCell id="c103" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Понятные правила и итоговую цену" vertex="1">
+          <mxGeometry height="131" width="287" x="1187" y="952" as="geometry" />
+        </mxCell>
+        <mxCell id="c104" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Личный кабинет 0/3; контроль квот и уведомления" vertex="1">
+          <mxGeometry height="131" width="287" x="1482" y="952" as="geometry" />
+        </mxCell>
+        <mxCell id="c105" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Электронные билеты; алгоритм отмены" vertex="1">
+          <mxGeometry height="131" width="287" x="1777" y="952" as="geometry" />
+        </mxCell>
+        <mxCell id="c106" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Напоминания; отзыв; повтор при спросе" vertex="1">
+          <mxGeometry height="131" width="287" x="2072" y="952" as="geometry" />
+        </mxCell>
+        <mxCell id="c107" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F8F8;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="KPI" vertex="1">
+          <mxGeometry height="131" width="265" x="25" y="1091" as="geometry" />
+        </mxCell>
+        <mxCell id="c108" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Охват, CTR" vertex="1">
+          <mxGeometry height="131" width="287" x="302" y="1091" as="geometry" />
+        </mxCell>
+        <mxCell id="c109" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="CTR =&amp;gt; карточка, просмотр условий" vertex="1">
+          <mxGeometry height="131" width="287" x="597" y="1091" as="geometry" />
+        </mxCell>
+        <mxCell id="c110" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Просмотр 3 дат, конверсия в оплату" vertex="1">
+          <mxGeometry height="131" width="287" x="892" y="1091" as="geometry" />
+        </mxCell>
+        <mxCell id="c111" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Paid conversion, отказы оплаты" vertex="1">
+          <mxGeometry height="131" width="287" x="1187" y="1091" as="geometry" />
+        </mxCell>
+        <mxCell id="c112" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Доля броней, ошибки, свободные квоты" vertex="1">
+          <mxGeometry height="131" width="287" x="1482" y="1091" as="geometry" />
+        </mxCell>
+        <mxCell id="c113" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Использование 3/3, отмены, CSAT" vertex="1">
+          <mxGeometry height="131" width="287" x="1777" y="1091" as="geometry" />
+        </mxCell>
+        <mxCell id="c114" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9A9A9A;strokeWidth=1;fontColor=#111111;fontSize=14;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=8;spacingTop=6;" value="Повторная покупка, NPS, жалобы" vertex="1">
+          <mxGeometry height="131" width="287" x="2072" y="1091" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
